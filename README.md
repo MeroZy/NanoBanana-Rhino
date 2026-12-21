@@ -1,34 +1,42 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Gemini Studio Logo" width="120" />
+<p align="center">
+  <img src="assets/logo.png" alt="Gemini Studio Logo" width="120" />
+</p>
 
 # Gemini Studio
 
-**Dockable AI rendering studio for Rhino 3D powered by Google Gemini.**  
-*(Formerly NanoBanana / Ai Render Gemini)*
+<p align="center">
+  <strong>Dockable AI rendering studio for Rhino 3D powered by Google Gemini.</strong><br />
+  <em>(Formerly NanoBanana / Ai Render Gemini)</em>
+</p>
 
-[![Release](https://img.shields.io/github/v/release/MeroZy/NanoBanana-Rhino?style=flat-square&color=3b82f6&label=Release)](https://github.com/MeroZy/NanoBanana-Rhino/releases/latest)
-[![Rhino 8](https://img.shields.io/badge/Rhino-8-1f2937?style=flat-square&logo=rhinoceros&logoColor=white)](https://www.rhino3d.com/)
-[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows&logoColor=white)](#requirements)
-[![Visits](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FMeroZy%2FNanoBanana-Rhino&label=Visits&icon=github&color=%23198754&message=&style=flat-square&tz=UTC)](https://github.com/MeroZy/NanoBanana-Rhino)
+<p align="center">
+  <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases/latest"><img src="https://img.shields.io/github/v/release/MeroZy/NanoBanana-Rhino?style=flat-square&color=3b82f6&label=Release" alt="Release" height="20" /></a>
+  <a href="https://www.rhino3d.com/"><img src="https://img.shields.io/badge/Rhino-8-1f2937?style=flat-square&logo=rhinoceros&logoColor=white" alt="Rhino 8" height="20" /></a>
+  <a href="#requirements"><img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Platform Windows" height="20" /></a>
+  <a href="https://github.com/MeroZy/NanoBanana-Rhino"><img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FMeroZy%2FNanoBanana-Rhino&label=Visits&icon=github&color=%23198754&message=&style=flat-square&tz=UTC" alt="Visits" height="20" /></a>
+</p>
 
-<br />
+<p align="center">
+  <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases/latest/download/Gemini_Studio_v1.3.0.rhi">
+    <img src="https://img.shields.io/badge/Download_Installer-.RHI_(v1.3.0)-2563EB?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Download Gemini Studio .RHI Installer" height="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases/latest/download/gemini-studio-1.3.0-rh8_0-win.yak">
+    <img src="https://img.shields.io/badge/Rhino_Package-.YAK_(v1.3.0)-111827?style=for-the-badge&logo=rhinoceros&logoColor=white" alt="Download Gemini Studio .YAK Package" height="42" />
+  </a>
+</p>
 
-<a href="https://github.com/MeroZy/NanoBanana-Rhino/releases/latest/download/Gemini_Studio_v1.3.0.rhi">
-  <img src="https://img.shields.io/badge/Download_Installer-.RHI_(v1.3.0)-2563EB?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Download Gemini Studio .RHI Installer" height="44" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/MeroZy/NanoBanana-Rhino/releases/latest/download/gemini-studio-1.3.0-rh8_0-win.yak">
-  <img src="https://img.shields.io/badge/Rhino_Package-.YAK_(v1.3.0)-111827?style=for-the-badge&logo=rhinoceros&logoColor=white" alt="Download Gemini Studio .YAK Package" height="44" />
-</a>
-
-<sub>
-  <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases">All Releases</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#whats-new-in-v130">Changelog</a> ·
-  <a href="https://github.com/MeroZy/NanoBanana-Rhino/issues">Report an Issue</a>
-</sub>
+<p align="center">
+  <sub>
+    <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases">All Releases</a> &nbsp;·&nbsp;
+    <a href="#installation">Installation</a> &nbsp;·&nbsp;
+    <a href="#features">Features</a> &nbsp;·&nbsp;
+    <a href="#whats-new-in-v130">Changelog</a> &nbsp;·&nbsp;
+    <a href="https://github.com/MeroZy/NanoBanana-Rhino/issues">Report an Issue</a>
+  </sub>
+</p>
 
 </div>
 
