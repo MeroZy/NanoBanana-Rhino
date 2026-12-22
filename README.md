@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/Download_Installer-.RHI_(v1.3.3)-2563EB?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Download Gemini Studio .RHI Installer" height="42" />
   </a>
   &nbsp;&nbsp;
-  <a href="#installation">
+  <a href="https://merozy.github.io/Gemini-Studio/#install">
     <img src="https://img.shields.io/badge/Package_Manager-gemini--studio-111827?style=for-the-badge&logo=rhinoceros&logoColor=white" alt="Install Gemini Studio from the Rhino Package Manager" height="42" />
   </a>
 </p>
@@ -82,11 +82,22 @@
 
 Use **one** of these options, not both.
 
-### Option 1: Rhino Package Manager *(Recommended)*
+### Option 1: Direct link to the Package Manager *(Recommended)*
 
-1. In **Rhino 8**, run the **`PackageManager`** command.
-2. Search for **`gemini-studio`** and click **Install**.
-3. Restart Rhino — the **Gemini Studio** panel opens by itself.
+1. Open the **[install page](https://merozy.github.io/Gemini-Studio/#install)** and click **Open Package Manager**.
+2. Allow your browser to open **Rhino**. The Package Manager opens.
+3. Select **`gemini-studio`** and click **Install**.
+4. Restart Rhino — the **Gemini Studio** panel opens by itself.
+
+You can also copy this link into your browser's address bar and press Enter:
+
+```text
+rhino8://package/search?name=gemini-studio
+```
+
+The link needs **Rhino 8 for Windows** on your computer. GitHub does not make `rhino8://` links clickable, so use the install page or copy the link.
+
+**If the link does not open Rhino:** run the **`PackageManager`** command in Rhino 8, search for **`gemini-studio`** and click **Install**.
 
 Rhino checks for package updates when it starts.
 
