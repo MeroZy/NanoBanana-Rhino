@@ -19,12 +19,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases/latest/download/Gemini_Studio_v1.3.0.rhi">
-    <img src="https://img.shields.io/badge/Download_Installer-.RHI_(v1.3.0)-2563EB?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Download Gemini Studio .RHI Installer" height="42" />
+  <a href="https://github.com/MeroZy/NanoBanana-Rhino/raw/main/Gemini_Studio_v1.3.3.rhi">
+    <img src="https://img.shields.io/badge/Download_Installer-.RHI_(v1.3.3)-2563EB?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Download Gemini Studio .RHI Installer" height="42" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases/latest/download/gemini-studio-1.3.0-rh8_0-win.yak">
-    <img src="https://img.shields.io/badge/Rhino_Package-.YAK_(v1.3.0)-111827?style=for-the-badge&logo=rhinoceros&logoColor=white" alt="Download Gemini Studio .YAK Package" height="42" />
+  <a href="#installation">
+    <img src="https://img.shields.io/badge/Package_Manager-gemini--studio-111827?style=for-the-badge&logo=rhinoceros&logoColor=white" alt="Install Gemini Studio from the Rhino Package Manager" height="42" />
   </a>
 </p>
 
@@ -33,7 +33,7 @@
     <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases">All Releases</a> &nbsp;·&nbsp;
     <a href="#installation">Installation</a> &nbsp;·&nbsp;
     <a href="#features">Features</a> &nbsp;·&nbsp;
-    <a href="#whats-new-in-v130">Changelog</a> &nbsp;·&nbsp;
+    <a href="#whats-new-in-v133">Changelog</a> &nbsp;·&nbsp;
     <a href="https://github.com/MeroZy/NanoBanana-Rhino/issues">Report an Issue</a>
   </sub>
 </p>
@@ -45,6 +45,14 @@
 ## Overview
 
 **Gemini Studio** embeds Google Gemini directly inside a sleek, dockable **Rhino 8** panel. Capture your active viewport or snip any region, apply architectural style presets, attach reference moodboards, and bring generated renders straight back into Rhino — all without leaving your model.
+
+## What's New in v1.3.3
+
+- **Opens by itself** — The panel opens every time Rhino starts.
+- **Older Rhino 8 support** — Works from Rhino 8.0 (tested on 8.21).
+- **Automatic cleanup** — Old versions from the `.rhi` installer are removed for you.
+- **Duplicate warning** — Tells you if the plugin is installed twice.
+- **Package Manager updates** — Package Manager users now update from there.
 
 ## What's New in v1.3.0
 
@@ -72,20 +80,22 @@
 
 ## Installation
 
-### Option 1: `.rhi` Installer *(Recommended)*
+Use **one** of these options, not both.
 
-1. Download **`Gemini_Studio_v1.3.0.rhi`** from the button above (or from the [Releases](https://github.com/MeroZy/NanoBanana-Rhino/releases/latest) page).
+### Option 1: Rhino Package Manager *(Recommended)*
+
+1. In **Rhino 8**, run the **`PackageManager`** command.
+2. Search for **`gemini-studio`** and click **Install**.
+3. Restart Rhino — the **Gemini Studio** panel opens by itself.
+
+Rhino checks for package updates when it starts.
+
+### Option 2: `.rhi` Installer
+
+1. Download **`Gemini_Studio_v1.3.3.rhi`** from the button above.
 2. Close any running instances of **Rhino 8**.
 3. Double-click the downloaded `.rhi` file to run the Rhino Installer Engine and follow the prompts.
-4. Open **Rhino 8** — the **Gemini Studio** panel will load automatically.
-
-### Option 2: `.yak` Package
-
-Download **`gemini-studio-1.3.0-rh8_0-win.yak`** from the [Releases](https://github.com/MeroZy/NanoBanana-Rhino/releases/latest) page and install it using Rhino's `yak` CLI:
-
-```powershell
-"C:\Program Files\Rhino 8\System\yak.exe" install gemini-studio-1.3.0-rh8_0-win.yak
-```
+4. Open **Rhino 8** — the **Gemini Studio** panel opens by itself.
 
 ## Quick Start
 
@@ -97,7 +107,7 @@ Download **`gemini-studio-1.3.0-rh8_0-win.yak`** from the [Releases](https://git
 
 ## Requirements
 
-- **Rhino 8** (Windows)
+- **Rhino 8** for Windows, version 8.0 or later
 - A **Google / Gemini account**
 - Active internet connection
 
