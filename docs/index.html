@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini Studio: AI rendering inside Rhino 8</title>
+<meta name="description" content="A free plugin that puts Google Gemini in a docked Rhino 8 panel. Capture your view, pick a style and place the image back in your model.">
+<link rel="canonical" href="https://merozy.github.io/NanoBanana-Rhino/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gemini Studio for Rhino 8">
+<meta property="og:description" content="Turn your Rhino view into a render, without leaving Rhino.">
+<meta property="og:url" content="https://merozy.github.io/NanoBanana-Rhino/">
+<meta property="og:image" content="https://merozy.github.io/NanoBanana-Rhino/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080b14">
+<link rel="icon" href="assets/logo.png">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="back" aria-hidden="true"><i></i><i></i><i></i><canvas></canvas></div>
+<header>
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="34" height="34">Gemini Studio</a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#styles">Styles</a>
+    <a href="https://github.com/MeroZy/NanoBanana-Rhino">GitHub</a>
+    <a class="btn" href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>Install</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="compare" data-rest="64">
+    <div class="layer before">
+      <img src="assets/model.webp" srcset="assets/model-960.webp 960w, assets/model.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Rhino view of a curved lakeside house, shown as a white model">
+      <div class="copy" aria-hidden="true"><strong>Turn your Rhino view into a render</strong><p>Gemini Studio is a free plugin that puts Google Gemini in a docked panel in Rhino&nbsp;8.</p></div>
+    </div>
+    <div class="layer after">
+      <img src="assets/night.webp" srcset="assets/night-960.webp 960w, assets/night.webp 1920w" sizes="100vw" width="1920" height="1080" alt="The same view rendered at dusk, with warm light inside and reflections in the water" fetchpriority="high">
+      <div class="copy"><h1>Turn your Rhino view into a render</h1><p>Gemini Studio is a free plugin that puts Google Gemini in a docked panel in Rhino&nbsp;8.</p></div>
+    </div>
+    <input type="range" min="0" max="100" value="64" step="1" aria-label="Compare the night render with the Rhino view">
+    <i class="line" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></i>
+    <div class="actions">
+      <a class="btn big" href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>Install in Rhino</a>
+      <a class="btn big glass" href="#how"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>See how it works</a>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="how">
+  <div class="stage">
+    <div class="words">
+      <h2>You never leave Rhino</h2>
+      <ol>
+        <li><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3M12 7l5 2.8v4.6L12 17l-5-2.6V9.8zM12 17v-4.6M7 9.8l5 2.6 5-2.6"/></svg></b><h3>Frame your view</h3><p>Work as you always do. The panel sits beside your model and opens with Rhino.</p></li>
+        <li><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></b><h3>Click Capture View</h3><p>The viewport image goes straight into Gemini. Use Snip Region when you only need a part of it.</p></li>
+        <li><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></b><h3>Pick a style</h3><p>The prompt is already written. Edit it, or send it as it is.</p></li>
+        <li><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></b><h3>Get the render</h3><p>The image comes back in the same panel. Send it to Rhino and it lands in your model as a picture.</p></li>
+      </ol>
+    </div>
+    <div class="glow"><div class="frame" role="img" aria-label="The Rhino window with the Gemini Studio panel. The view is captured, the Golden Hour style is chosen and the render appears in the panel.">
+      <div class="window">
+        <img class="chrome" src="assets/rhino.webp" alt="" width="1920" height="1080" loading="lazy">
+        <div class="viewport"><img src="assets/model.webp" alt="" width="1920" height="1080" loading="lazy"><img class="vtab" src="assets/tab.webp" alt=""><i class="flash"></i></div>
+        <div class="gem">
+          <img class="bar" src="assets/bar-start.webp" alt="" loading="lazy"><img class="bar on" src="assets/bar-golden.webp" alt="" loading="lazy">
+          <p class="hello">Where should we start?</p>
+          <div class="chat">
+            <p class="bubble">Render this 3D Rhino model during golden hour sunset. Preserve exact geometry and camera angle.</p>
+            <div class="wait"><i></i><i></i><i></i></div>
+            <img class="result" src="assets/golden.webp" alt="" width="1920" height="1080" loading="lazy">
+          </div>
+          <div class="ask">
+            <img class="thumb" src="assets/model-960.webp" alt="" loading="lazy">
+            <p class="empty">Ask Gemini</p>
+            <p class="typed">Render this 3D Rhino model during golden hour sunset. Preserve exact geometry and camera angle. Warm low-angle sunlight, long soft shadows, glowing interior accents, rich atmospheric sky, and cinematic architectural photography.</p>
+            <i class="send"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></i>
+          </div>
+        </div>
+        <svg class="cursor" viewBox="0 0 24 24"><path d="M5 2l14 11-6.4.9L9.4 20z"/></svg>
+      </div>
+    </div></div>
+    <div class="reveal"><img src="assets/golden.webp" srcset="assets/golden-960.webp 960w, assets/golden.webp 1920w" sizes="100vw" width="1920" height="1080" alt="The finished golden hour render of the lakeside house" loading="lazy"><p><span>Same building, </span><span>same camera, </span><span>new light</span></p></div>
+  </div>
+</section>
+
+<section class="styles" id="styles">
+  <div class="styles-head">
+    <h2>One view, as many looks as you need</h2>
+    <p>Seven styles come with the plugin. Each one asks Gemini to keep your design as it is, and you can add your own.</p>
+  </div>
+  <div class="strips">
+    <img class="strip" src="assets/model.webp" alt="Rhino view" width="1920" height="1080" loading="lazy">
+    <img class="strip" src="assets/golden.webp" alt="Golden Hour render" width="1920" height="1080" loading="lazy">
+    <img class="strip" src="assets/night.webp" alt="Night render" width="1920" height="1080" loading="lazy">
+    <img class="strip" src="assets/clay.webp" alt="Clay model render" width="1920" height="1080" loading="lazy">
+    <img class="strip" src="assets/sketch.webp" alt="Watercolour sketch" width="1920" height="1080" loading="lazy">
+  </div>
+  <div class="tabs" role="group" aria-label="Choose a look">
+    <button type="button" aria-pressed="false"><img src="assets/model-960.webp" alt="" width="960" height="540" loading="lazy"><span>Rhino view</span></button>
+    <button type="button" aria-pressed="true"><img src="assets/golden-960.webp" alt="" width="960" height="540" loading="lazy"><span>Golden Hour</span></button>
+    <button type="button" aria-pressed="false"><img src="assets/night-960.webp" alt="" width="960" height="540" loading="lazy"><span>Night</span></button>
+    <button type="button" aria-pressed="false"><img src="assets/clay-960.webp" alt="" width="960" height="540" loading="lazy"><span>Clay</span></button>
+    <button type="button" aria-pressed="false"><img src="assets/sketch-960.webp" alt="" width="960" height="540" loading="lazy"><span>Sketch</span></button>
+  </div>
+  <div class="prompt"><h3>The prompt it sends</h3><p id="stylePrompt" aria-live="polite">Render this 3D Rhino model during golden hour sunset. Preserve exact geometry and camera angle. Warm low-angle sunlight, long soft shadows, glowing interior accents, rich atmospheric sky, and cinematic architectural photography.</p></div>
+</section>
+
+<section class="inside">
+  <div class="inside-head">
+    <h2>It works indoors too</h2>
+    <p>The Interior style asks for natural window light and real wood, stone and fabric. Drag the line to compare.</p>
+  </div>
+  <div class="compare" data-rest="42">
+    <img src="assets/room-model.webp" srcset="assets/room-model-960.webp 960w, assets/room-model.webp 1920w" sizes="92vw" width="1920" height="1080" alt="Rhino view of a double-height living room with a curved stair" loading="lazy">
+    <img class="after" src="assets/room-render.webp" srcset="assets/room-render-960.webp 960w, assets/room-render.webp 1920w" sizes="92vw" width="1920" height="1080" alt="The same room rendered with oak stairs, travertine floor and evening sun" loading="lazy">
+    <span class="tag left">Rhino view</span><span class="tag right">Interior</span>
+    <input type="range" min="0" max="100" value="42" step="1" aria-label="Compare the Rhino view with the interior render">
+    <i class="line" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></i>
+  </div>
+</section>
+
+<section class="work">
+  <h2>Complex geometry, straight from Grasshopper</h2>
+  <div class="shots">
+    <figure><img src="assets/pavilion.webp" srcset="assets/pavilion-960.webp 960w, assets/pavilion.webp 1854w" sizes="(max-width:900px) 92vw, 60vw" width="1854" height="1080" loading="lazy" alt="Rhino window with a white waffle pavilion model. The panel shows it rendered in timber in a park."><figcaption>A waffle pavilion, rendered in timber</figcaption></figure>
+    <figure><img src="assets/towers.webp" srcset="assets/towers-960.webp 960w, assets/towers.webp 1854w" sizes="(max-width:900px) 92vw, 60vw" width="1854" height="1080" loading="lazy" alt="Rhino window with a cluster of white cell towers. The panel shows them rendered with planted roofs in a forest."><figcaption>A cluster of cells, rendered with planted roofs</figcaption></figure>
+  </div>
+  <p class="small">Screens from Rhino 8 with an earlier version of the panel.</p>
+</section>
+
+<section class="more">
+  <div class="more-in">
+    <h2>Set it once, then forget the settings</h2>
+    <dl>
+      <div><dt><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></b>Display mode</dt><dd>Switch to Rendered, or any mode you choose, for the capture. Your own mode comes back after.</dd></div>
+      <div><dt><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></svg></b>Capture size</dt><dd>Standard, square, 1920 x 1080, or exactly what the viewport shows.</dd></div>
+      <div><dt><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></b>Named views</dt><dd>Save the camera with each capture and return to the same angle later.</dd></div>
+      <div><dt><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg></b>Your own styles</dt><dd>Write a prompt once and it stays in the panel as a button.</dd></div>
+      <div><dt><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11l-9 9a6 6 0 0 1-8.500-8.500l8.600-8.500a4 4 0 0 1 5.700 5.700l-8.600 8.500a2 2 0 0 1-2.800-2.800l8-8"/></svg></b>Reference images</dt><dd>Attach a moodboard or a material photo beside your capture.</dd></div>
+      <div><dt><b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.500"/><rect x="14" y="3" width="7" height="7" rx="1.500"/><rect x="3" y="14" width="7" height="7" rx="1.500"/><rect x="14" y="14" width="7" height="7" rx="1.500"/></svg></b>Your renders</dt><dd>Browse past images and send any of them back to Rhino.</dd></div>
+    </dl>
+    <div class="screens">
+      <img src="assets/panel-settings.webp" width="1000" height="1400" loading="lazy" alt="Settings tab with display mode, capture quality and automation switches">
+      <img src="assets/panel-downloads.webp" width="1000" height="1400" loading="lazy" alt="Downloads tab with four renders and a To Rhino button under each">
+    </div>
+  </div>
+</section>
+
+<section class="privacy">
+  <b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5zM8.500 12l2.500 2.500 4.500-5"/></svg></b>
+  <h2>Your model file stays on your computer</h2>
+  <p>Gemini gets the picture you capture, the prompt, and any reference image you add. It goes through your own Google account. If you turn on archiving, copies are saved in your Documents folder, under Gemini_Rhino_Captures.</p>
+</section>
+
+<section class="install" id="install">
+  <h2>Install it in a minute</h2>
+  <div class="ways">
+    <div>
+      <h3>From the Package Manager</h3>
+      <ol>
+        <li>In Rhino 8, type <b>PackageManager</b> and press Enter.</li>
+        <li>Search for <b>gemini-studio</b> and click Install.</li>
+        <li>Restart Rhino. The panel opens by itself.</li>
+      </ol>
+      <div class="field"><span id="pkg">gemini-studio</span><button class="btn glass" id="copy" type="button">Copy the name</button></div>
+      <div class="actions"><a class="btn big" href="rhino8://package/search?name=gemini-studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>Open Package Manager</a></div>
+      <p class="small">The button needs Rhino 8 on this computer. Rhino can update the plugin for you later.</p>
+    </div>
+    <div class="other">
+      <h3>With the installer</h3>
+      <ol>
+        <li>Download the file and close Rhino.</li>
+        <li>Double-click the file and follow the steps.</li>
+        <li>Open Rhino. The panel opens by itself.</li>
+      </ol>
+      <div class="actions"><a class="btn glass" href="https://github.com/MeroZy/NanoBanana-Rhino/raw/main/Gemini_Studio_v1.3.3.rhi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>Download version 1.3.3</a></div>
+      <p class="small">Use one way only. Two copies can cause a loading error.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <h2>Questions</h2>
+  <div>
+    <details><summary>What do I need?</summary><p>Rhino 8 on Windows, a Google account that can use Gemini, and an internet connection.</p></details>
+    <details><summary>Which Rhino 8 versions work?</summary><p>It is built for Rhino 8.0 and later, and tested on 8.21. It does not run on Rhino 7 or on a Mac.</p></details>
+    <details><summary>Is it free?</summary><p>The plugin is free. You use your own Gemini account, so Google’s limits and plans apply.</p></details>
+    <details><summary>I closed the panel. How do I get it back?</summary><p>Type GeminiStudio in Rhino. It also opens the next time Rhino starts.</p></details>
+    <details><summary>Will Gemini keep my design exact?</summary><p>The prompts ask it to, but AI images can still change details. Check the result before you share it.</p></details>
+    <details><summary>What is new in 1.3.3?</summary><p>The panel opens every time Rhino starts, it works on older Rhino 8 versions from 8.0, old installer versions are cleaned up for you, and it warns you if two copies are installed. <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases">See all releases</a></p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="last">
+    <img src="assets/night.webp" width="1920" height="1080" loading="lazy" alt="">
+    <h2>Open Rhino and render your first view</h2>
+    <a class="btn big" href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>Install in Rhino</a>
+  </div>
+  <div class="legal">
+    <p>Made by <a href="https://www.linkedin.com/in/amrkhaled2/">Amr Khaled</a>. If it saves you time, you can <a href="https://ko-fi.com/merozy">buy me a coffee</a> or <a href="https://github.com/MeroZy/NanoBanana-Rhino/issues">report a problem</a>.</p>
+    <p class="small">Gemini Studio is an independent plugin. It is not made or endorsed by Google or McNeel. Gemini is a trademark of Google. Rhino is a trademark of Robert McNeel &amp; Associates. Images on this page were made with AI from Rhino views. The panel in the scroll story is a demo.</p>
+  </div>
+</footer>
+</body>
+</html>
