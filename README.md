@@ -12,14 +12,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases/latest"><img src="https://img.shields.io/github/v/release/MeroZy/NanoBanana-Rhino?style=flat-square&color=3b82f6&label=Release" alt="Release" height="20" /></a>
+  <a href="https://github.com/MeroZy/Gemini-Studio/releases/latest"><img src="https://img.shields.io/github/v/release/MeroZy/Gemini-Studio?style=flat-square&color=3b82f6&label=Release" alt="Release" height="20" /></a>
   <a href="https://www.rhino3d.com/"><img src="https://img.shields.io/badge/Rhino-8-1f2937?style=flat-square&logo=rhinoceros&logoColor=white" alt="Rhino 8" height="20" /></a>
   <a href="#requirements"><img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Platform Windows" height="20" /></a>
-  <a href="https://github.com/MeroZy/NanoBanana-Rhino"><img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FMeroZy%2FNanoBanana-Rhino&label=Visits&icon=github&color=%23198754&message=&style=flat-square&tz=UTC" alt="Visits" height="20" /></a>
+  <a href="https://github.com/MeroZy/Gemini-Studio"><img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FMeroZy%2FNanoBanana-Rhino&label=Visits&icon=github&color=%23198754&message=&style=flat-square&tz=UTC" alt="Visits" height="20" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MeroZy/NanoBanana-Rhino/raw/main/Gemini_Studio_v1.3.3.rhi">
+  <a href="https://github.com/MeroZy/Gemini-Studio/raw/main/Gemini_Studio_v1.3.3.rhi">
     <img src="https://img.shields.io/badge/Download_Installer-.RHI_(v1.3.3)-2563EB?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Download Gemini Studio .RHI Installer" height="42" />
   </a>
   &nbsp;&nbsp;
@@ -30,11 +30,11 @@
 
 <p align="center">
   <sub>
-    <a href="https://github.com/MeroZy/NanoBanana-Rhino/releases">All Releases</a> &nbsp;·&nbsp;
+    <a href="https://github.com/MeroZy/Gemini-Studio/releases">All Releases</a> &nbsp;·&nbsp;
     <a href="#installation">Installation</a> &nbsp;·&nbsp;
     <a href="#features">Features</a> &nbsp;·&nbsp;
     <a href="#whats-new-in-v133">Changelog</a> &nbsp;·&nbsp;
-    <a href="https://github.com/MeroZy/NanoBanana-Rhino/issues">Report an Issue</a>
+    <a href="https://github.com/MeroZy/Gemini-Studio/issues">Report an Issue</a>
   </sub>
 </p>
 
